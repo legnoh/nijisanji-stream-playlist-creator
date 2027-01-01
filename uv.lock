@@ -185,11 +185,11 @@ wheels = [
 
 [[package]]
 name = "janome"
-version = "0.6.0"
+version = "0.6.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ce/17/c14b4116f1aa5293430a90af9c3da6d0f5f701e11b25a7aa9efaaa09b715/janome-0.6.0.tar.gz", hash = "sha256:059f4d5b27c93a0352207b9e7a9c0c01d5f1983e2cfe5bdd89a6abaed2785006", size = 19384085, upload-time = "2026-12-27T02:10:53.534Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c8/8f/35cd26958d647d3db6a489d9f707f768cdd4f85c867c7470f507ee59282b/janome-0.6.1.tar.gz", hash = "sha256:33f26a4c5827c04e7b3536fd424397f3b84ed0a5f2102bb43cad9df94a4a5092", size = 19384871, upload-time = "2026-12-30T15:12:23.92Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/96/76/d14c81f69a26cdab61d6401a664d254fac52edee3df2ef9986c2cbd91c9d/janome-0.6.0-py3-none-any.whl", hash = "sha256:e07d16cc193f21ee8c622e2d2b04e839bd411055461e710212de31e9a983c8c6", size = 19650925, upload-time = "2026-12-27T02:10:47.182Z" },
+    { url = "https://files.pythonhosted.org/packages/a7/4d/6c7cee81560f15b76e12462d808a1d9b84c4486bae1718f2af41ee9dee43/janome-0.6.1-py3-none-any.whl", hash = "sha256:76d091dafab7f5d167dd2859d7219a8f974d96d0ca317a544b3eb2d50880c8e5", size = 19652341, upload-time = "2026-12-30T15:12:17.554Z" },
 ]
 
 [[package]]
@@ -226,7 +226,7 @@ requires-dist = [
     { name = "google-api-python-client", specifier = ">=2.204.1" },
     { name = "google-auth-httplib2", specifier = ">=0.4.4" },
     { name = "google-auth-oauthlib", specifier = ">=1.6.0" },
-    { name = "janome", specifier = ">=0.6.0" },
+    { name = "janome", specifier = ">=0.6.1" },
     { name = "langdetect", specifier = ">=1.0.9" },
     { name = "oauth2client", specifier = ">=4.1.3" },
     { name = "pydantic", specifier = ">=2.14.4" },
